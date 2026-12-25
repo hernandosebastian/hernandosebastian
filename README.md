@@ -1,35 +1,20 @@
-# 👨‍💻 Sebastián Hernando | Ingeniero de Software SemiSenior
+# Sebastián Hernando
 
-Soy **Sebastián Hernando**, **Ingeniero de Software Full-Stack SemiSenior** con más de **2 años** de experiencia creando soluciones escalables, aplicando buenas prácticas como **principios SOLID**, **testing automatizado** y **procesos eficientes**. Actualmente trabajo como **SemiSenior** en **IVCISA**, y en **Bigger** colaboré en el desarrollo de **MVPs**, la mejora de plataformas en producción y la incorporación de nuevas funcionalidades en sistemas existentes.
+Solutions Architect SSR y Full-Stack Developer en IVCISA. Trabajo en ZenCost, una plataforma de FinOps en AWS Marketplace.
 
-**¿Interesado en colaborar o en contacto profesional?**  
-Estaré encantado de responder a cualquier consulta o propuesta.
+Casi todo mi código está en repositorios privados. Por eso cuento los proyectos en mi sitio: qué problema había, qué decidí, qué descarté y qué resultado tuvo.
 
-## 🌐 Conecta conmigo
+**[Ver los casos en sebastianhernando.dev](https://www.sebastianhernando.dev/es)**
 
-- [LinkedIn](https://www.linkedin.com/in/sebastianhernando/)
-- [Correo electrónico](mailto:sebastianhernando.dev@gmail.com)
+| Caso | De qué trata |
+|---|---|
+| [De crontab a serverless](https://www.sebastianhernando.dev/es/proyecto/scheduled-jobs) | Medir en producción para elegir entre Lambda y Fargate |
+| [Backend hexagonal](https://www.sebastianhernando.dev/es/proyecto/hexagonal-backend) | 34 módulos migrados sin cambiar la API |
+| [Caché en toda la plataforma](https://www.sebastianhernando.dev/es/proyecto/platform-cache) | Una capa con ElastiCache que se renueva con los datos |
+| [Plataforma de soporte](https://www.sebastianhernando.dev/es/proyecto/support-platform) | Producto serverless completo, hecho por una sola persona |
 
+**Trabajo con:** AWS, Python, TypeScript, React, PostgreSQL y Terraform.
 
-## 🚀 Proyectos Destacados
+**Certificaciones:** [AWS Security – Specialty](https://www.credly.com/badges/a1a0ad98-d1bb-4557-9ea1-9586d87c5ce9), [AWS Solutions Architect – Associate](https://www.credly.com/badges/eaee16d9-af01-4a53-92cc-b5240df58edd) y [AWS Cloud Practitioner](https://www.credly.com/badges/9efd1c97-0a8c-405d-86c4-7a4b6d21775e).
 
-- **My Mood**: Aplicación web diseñada para rastrear el estado de ánimo del usuario a lo largo del tiempo, permitiendo la visualización y análisis de su evolución.
-
-
-## 💼 Visita mi Portfolio
-
-Puedes ver más sobre mis proyectos y habilidades en mi [**Portfolio**](https://sebastianhernando-dev.netlify.app/).
-
-## 📄 Curriculum Vitae
-
-Puedes ver mi Curriculum Vitae completo [aquí](https://sebastianhernando-dev.netlify.app/assets/pdf/sebastian-hernando-curriculum-vitae.pdf).
-
-## 🛠️ Tecnologías y Herramientas
-
-- **Frontend:** React, Vue, JavaScript, TypeScript
-- **Backend:** Node.js, NestJS, PHP, Laravel, C#, .NET 8
-- **Bases de datos:** MySQL, MSSQL, MongoDB, DynamoDB, TypeORM
-- **Cloud:** AWS (Lambda, API Gateway, Cognito, SES, AppRunner, Amplify, etc.), Azure (Functions, Blob Storage)
-- **Testing:** Jest, Cypress, Playwright, Supertest, xUnit
-- **DevOps:** CI/CD, Docker, Serverless, Git, Azurite, SonarQube
-- **Otros:** Apache Avro, AutoMapper, Polly, Stripe, Stellar, React Query, LocalStack, Oracle
+[LinkedIn](https://www.linkedin.com/in/sebastianhernando/) · [Correo](mailto:sebastianhernando.dev@gmail.com)
